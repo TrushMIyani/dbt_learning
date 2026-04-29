@@ -1,0 +1,17 @@
+version: 2
+
+models:
+  - name: stg_test
+    description: Staging model built from the raw hosts source.
+    columns:
+      - name: id
+        tests:
+          - not_null
+          - unique
+
+  - name: mart_greeting
+    description: Simple mart model derived from stg_test.
+    columns:
+      - name: name_upper
+        tests:
+          - not_null

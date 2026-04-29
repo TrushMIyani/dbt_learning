@@ -1,0 +1,8 @@
+.venv/
+.venv312/
+target/
+dbt_packages/
+logs/
+duckdb/
+*.duckdb
+.user.yml
